@@ -1,2 +1,2 @@
-# Yasser-JINANI
-Portfolio AI&amp;DATA
+# Portfolio de Yasser JINANI
+Portfolio AI AND DATA
